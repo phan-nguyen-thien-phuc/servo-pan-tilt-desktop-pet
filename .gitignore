@@ -1,0 +1,20 @@
+# Compiled binaries and build artifacts
+*.bin
+*.elf
+*.hex
+*.o
+*.d
+*.a
+*.so
+build/
+.pio/
+
+# Editor / IDE temporary files
+.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# OS clutter
+.DS_Store
+Thumbs.db
